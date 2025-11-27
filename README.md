@@ -4,7 +4,7 @@ This project will document how to deploy an Nginx web server on Amazon EC2 and p
 
 ## Prerequisites
 
-* Have an AWS account
+* Have an AWS account.
 * Buy a domain name (morykoulibaly.co.uk)
 
 ## STEP 1: Launch an EC2 instance
